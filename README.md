@@ -203,3 +203,17 @@ The analysis notebook contains all Python code, statistical tests, visualization
 - [x] Machine Learning
 - [x] Model Evaluation
 - [x] Final Conclusion
+
+## 15. Key Visualizations
+
+### Win Rate by Losing Streak Group
+
+![Win Rate by Losing Streak Group](win_rate_by_streak.png)
+
+### Individual Performance by Losing Streak Group
+
+![Individual Performance by Losing Streak Group](performance_by_streak.png)
+
+### Machine Learning Model Comparison
+
+![Machine Learning Model Comparison](model_comparison.png)
