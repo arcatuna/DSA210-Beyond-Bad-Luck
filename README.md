@@ -191,20 +191,9 @@ Future research could include:
 
 The analysis notebook contains all Python code, statistical tests, visualizations, machine learning models, and result interpretations.
 
-## 14. Project Status
 
-- [x] Research Question and Hypothesis Development
-- [x] Data Collection
-- [x] Data Cleaning
-- [x] Feature Engineering
-- [x] Exploratory Data Analysis
-- [x] Data Visualization
-- [x] Hypothesis Testing
-- [x] Machine Learning
-- [x] Model Evaluation
-- [x] Final Conclusion
 
-## 15. Key Visualizations
+## 14. Key Visualizations
 
 ### Win Rate by Losing Streak Group
 
